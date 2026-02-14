@@ -4,7 +4,7 @@ version = "0.2.16"
 edition = "2024"
 license = "MIT"
 description = "A Rust library for calculating the Hamming distance between two strings."
-repository = ""
+repository = "https://github.com/sbeskur/hamming-distance"
 authors = ["Sam Beskur"]
 
 [features]
