@@ -1,0 +1,10 @@
+[package]
+name = "hamming-distance"
+version = "0.2.16"
+edition = "2024"
+
+[features]
+default = []
+std = []
+
+[dependencies]

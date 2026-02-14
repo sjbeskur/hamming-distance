@@ -1,0 +1,26 @@
+language: rust
+
+rust:
+  - stable
+
+cache: cargo
+
+jobs:
+  include:
+    - stage: test
+      script:
+        - cargo test
+        - cargo test --features std
+
+    - stage: deploy
+      script:
+        - cargo doc --no-deps --features std
+      # deploy:
+      #   provider: pages
+      #   edge: true
+      #   skip_cleanup: true
+      #   github_token: "$GITHUB_TOKEN"
+      #   local_dir: target/doc
+      #   keep_history: true
+      #   on:
+      #     branch: main
